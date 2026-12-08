@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- 技能 / MCP：中心技能仓 + 三个外部工具节点，连线表示可挂载 -->
+  <path
+    d="M24 24 15 16.4M24 24l9-7.6M24 24v9.4"
+    stroke="#cfcfcf"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <circle cx="11.8" cy="13.2" r="5.4" stroke="#cfcfcf" stroke-width="2.2" />
+  <circle cx="36.2" cy="13.2" r="5.4" stroke="#cfcfcf" stroke-width="2.2" />
+  <circle cx="24" cy="37.4" r="5.4" stroke="#cfcfcf" stroke-width="2.2" />
+  <circle cx="24" cy="24" r="4.2" fill="#e1fd09" />
+</svg>
